@@ -1,0 +1,5 @@
+node_modules/
+.env
+onebag.sqlite
+onebag.sqlite-shm
+onebag.sqlite-wal
